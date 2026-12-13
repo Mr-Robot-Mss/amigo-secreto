@@ -626,14 +626,14 @@
           <h2>¿Quién eres?</h2>
           <p>Toca solamente tu nombre. Después tendrás que confirmarlo antes de ver el resultado.</p>
         </div>
-        <div class="counter-pill">🔒 Código privado por persona</div>
+        <div class="counter-pill">🔒 Un sorteo por persona</div>
       </div>
 
       <div class="names-grid" id="namesGrid"></div>
 
       <div class="privacy">
         <span>🙈</span>
-        <span>Tu código es personal. Puedes volver a consultar tu mismo resultado desde cualquier dispositivo.</span>
+        <span>Selecciona únicamente tu nombre. Anota tu resultado antes de cerrar: solo se muestra una vez.</span>
       </div>
     </section>
 
@@ -646,12 +646,12 @@
         <div class="modal-icon">👀</div>
         <h3 id="confirmTitle">¿Seguro?</h3>
         <p id="confirmText">Confirma que eres esta persona antes de revelar el resultado.</p>
-<label for="privateCode" style="display:block;text-align:left;margin:18px 0 6px;color:#cbd5e1">Código privado</label><input id="privateCode" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Pega tu código" style="width:100%;padding:14px;border-radius:14px;border:1px solid #64748b;background:#0f172a;color:white;font:inherit"><p id="error" role="alert" style="color:#fda4af;margin-top:10px"></p>
+<p id="error" role="alert" style="color:#fda4af;margin-top:10px"></p>
         <div class="actions">
           <button class="ghost-btn" id="cancelBtn">No, volver</button>
           <button class="primary-btn" id="confirmBtn">Sí, soy yo</button>
         </div>
-        <div class="warning">🔒 Solo tu código privado permite ver tu resultado.</div>
+        <div class="warning">⚠️ Confirma solo si eres esta persona. El resultado no se podrá volver a consultar.</div>
       </div>
 
       <div class="reveal-stage" id="revealStage">
@@ -669,5 +669,5 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="/app.js" defer></script>
+  <script src="/app.js?v=2" defer></script>
 </body></html>

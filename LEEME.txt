@@ -1,0 +1,8 @@
+Actualización sin código privado. No ejecutar npm run setup ni schema.sql.
+1. Ejecutar supabase/sin-codigo.sql en el SQL Editor del proyecto existente.
+2. Copiar api/draw.js, public/app.js y public/index.html sobre los archivos existentes del repositorio.
+3. git add api/draw.js public/app.js public/index.html
+   git commit -m "Eliminar codigo privado del sorteo"
+   git push
+4. Verificar el despliegue. No se cambian asignaciones ni fechas de revelación anteriores.
+Sin autenticación cualquiera puede seleccionar el nombre ajeno. El resultado se entrega una sola vez; si se pierde la respuesta o se cierra la página, no se puede recuperar desde la interfaz. Un administrador puede recuperarlo de manera privada. La clave de Supabase sigue siendo necesaria en Vercel. No se ha probado contra el proyecto real.
